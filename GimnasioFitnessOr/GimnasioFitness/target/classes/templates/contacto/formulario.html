@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="~{layout}">
+<head>
+    <title>Contacto</title>
+</head>
+<body>
+<main layout:fragment="contenido">
+
+    <h2 class="page-title">Quejas, Consultas y Sugerencias</h2>
+
+    <div class="form-card">
+        <p style="color: #555; margin-bottom: 24px; font-size: 0.95rem; line-height: 1.6;">
+            Tienes alguna consulta, queja o sugerencia para nuestro equipo?
+            Completa el formulario y nos pondremos en contacto contigo a la brevedad.
+        </p>
+
+        <form>
+            <div class="form-group">
+                <label for="nombre">Nombre Completo</label>
+                <input type="text" id="nombre" name="nombre"
+                       placeholder="Tu nombre completo">
+            </div>
+
+            <div class="form-group">
+                <label for="correo">Correo Electronico</label>
+                <input type="email" id="correo" name="correo"
+                       placeholder="tucorreo@ejemplo.com">
+            </div>
+
+            <div class="form-group">
+                <label for="asunto">Asunto</label>
+                <input type="text" id="asunto" name="asunto"
+                       placeholder="Ej: Consulta sobre horarios">
+            </div>
+
+            <div class="form-group">
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje"
+                          placeholder="Escribe tu mensaje aqui..."></textarea>
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+                <button type="reset" class="btn btn-secondary">Limpiar</button>
+            </div>
+        </form>
+    </div>
+
+</main>
+</body>
+</html>

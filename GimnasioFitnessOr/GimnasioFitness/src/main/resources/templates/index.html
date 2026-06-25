@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="~{layout}">
+<head>
+    <title>Inicio</title>
+</head>
+<body>
+<main layout:fragment="contenido">
+
+    <!-- HERO -->
+    <section class="hero">
+        <h2>Transforma tu Cuerpo, Transforma tu Vida</h2>
+        <p>Unete a nuestra comunidad fitness y alcanza tus metas con el apoyo de entrenadores profesionales en Relieve Strength.</p>
+        <a th:href="@{/servicios}" class="btn btn-primary">Ver todas las clases</a>
+    </section>
+
+    <!-- STATS -->
+    <div class="stats-grid">
+        <div class="stat-card">
+            <div class="numero">+500</div>
+            <div class="etiqueta">Miembros Activos</div>
+        </div>
+        <div class="stat-card">
+            <div class="numero">20</div>
+            <div class="etiqueta">Clases Semanales</div>
+        </div>
+        <div class="stat-card">
+            <div class="numero">10</div>
+            <div class="etiqueta">Entrenadores</div>
+        </div>
+        <div class="stat-card">
+            <div class="numero">5</div>
+            <div class="etiqueta">Anos de Experiencia</div>
+        </div>
+    </div>
+
+    <!-- CLASE DESTACADA -->
+    <div class="clase-destacada">
+        <span class="badge">Clase Destacada del Mes</span>
+        <h3>Relieve Strength</h3>
+        <p>
+            El <strong>CrossFit</strong> es un programa de entrenamiento de alta intensidad que combina
+            levantamiento de pesas, cardio explosivo y movimientos funcionales. Ideal para quienes buscan
+            resultados rapidos, quemar calorias y mejorar su resistencia fisica y mental.
+        </p>
+        <p>
+            Horarios: Lunes, Miercoles y Viernes &middot; 6:00 AM y 7:00 PM<br>
+            Instructor: Osvaldo Salas &middot; Nivel: Intermedio / Avanzado<br>
+            Precio: 8,000 colones por clase
+        </p>
+        <!-- IMAGEN DESTACADA -->
+        <img
+            src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200&q=80"
+            alt="Clase de CrossFit en Relieve Strength"
+            class="imagen-clase">
+    </div>
+
+</main>
+</body>
+</html>

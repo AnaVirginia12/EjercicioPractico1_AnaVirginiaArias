@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="~{layout}">
+<head>
+    <title>Reservas</title>
+</head>
+<body>
+<main layout:fragment="contenido">
+
+    <div class="barra-acciones">
+        <h2 class="page-title">Reservas de Clases</h2>
+        <a th:href="@{/reservas/nueva}" class="btn btn-primary">Nueva Reserva</a>
+    </div>
+
+    <div class="tabla-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Cliente</th>
+                    <th>Fecha</th>
+                    <th>Clase Reservada</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr th:each="res : ${reservas}">
+                    <td th:text="${res.id}"></td>
+                    <td th:text="${res.nombreCliente}"></td>
+                    <td th:text="${res.fecha}"></td>
+                    <td th:text="${res.servicio.nombre}"></td>
+                    <td>
+                        <a th:href="@{/reservas/editar/{id}(id=${res.id})}"
+                           class="btn btn-warning btn-sm">Editar</a>
+                        <a th:href="@{/reservas/eliminar/{id}(id=${res.id})}"
+                           class="btn btn-danger btn-sm"
+                           onclick="return confirm('Desea eliminar esta reserva?')">Eliminar</a>
+                    </td>
+                </tr>
+                <tr th:if="${#lists.isEmpty(reservas)}">
+                    <td colspan="5" style="text-align:center; color:#999; padding: 24px;">
+                        No hay reservas registradas.
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</main>
+</body>
+</html>

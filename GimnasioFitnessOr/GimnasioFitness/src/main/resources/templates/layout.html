@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title layout:title-pattern="$CONTENT_TITLE - Relieve Strength">Relieve Strength</title>
+    <link rel="stylesheet" th:href="@{/css/estilos.css}">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-brand">
+            <h1>RELIEVE <span>STRENGTH</span></h1>
+            <p>Centro Fitness de Alto Rendimiento</p>
+        </div>
+    </header>
+
+    <!-- NAVBAR -->
+    <nav>
+        <ul>
+            <li><a th:href="@{/}">Inicio</a></li>
+            <li><a th:href="@{/categorias}">Categorias</a></li>
+            <li><a th:href="@{/servicios}">Clases</a></li>
+            <li><a th:href="@{/reservas}">Reservas</a></li>
+            <li><a th:href="@{/contacto}">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- CONTENIDO -->
+    <main layout:fragment="contenido">
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 <span>Relieve Strength</span> &middot; Todos los derechos reservados &middot; Desarrollado con Spring Boot &amp; Thymeleaf</p>
+    </footer>
+
+</body>
+</html>
